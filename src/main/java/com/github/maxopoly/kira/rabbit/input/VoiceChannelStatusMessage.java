@@ -6,7 +6,6 @@ import java.time.Duration;
 import java.util.Timer;
 import java.util.TimerTask;
 
-import net.dv8tion.jda.api.entities.channel.concrete.TextChannel;
 import net.dv8tion.jda.api.entities.channel.concrete.VoiceChannel;
 import org.json.JSONObject;
 
