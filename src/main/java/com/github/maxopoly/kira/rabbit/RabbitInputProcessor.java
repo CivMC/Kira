@@ -6,6 +6,7 @@ import org.json.JSONObject;
 import com.github.maxopoly.kira.KiraMain;
 import com.github.maxopoly.kira.command.model.json.JsonInputHandler;
 import com.github.maxopoly.kira.rabbit.input.AddAuthMessage;
+import com.github.maxopoly.kira.rabbit.input.CheckGuildTagMessage;
 import com.github.maxopoly.kira.rabbit.input.ConsoleForwardMessage;
 import com.github.maxopoly.kira.rabbit.input.CreateGroupChatMessage;
 import com.github.maxopoly.kira.rabbit.input.DeleteGroupChatMessage;
@@ -37,6 +38,7 @@ public class RabbitInputProcessor extends JsonInputHandler<RabbitInputSupplier> 
 	@Override
 	protected void registerCommands() {
 		registerCommand(new AddAuthMessage());
+		registerCommand(new CheckGuildTagMessage());
 		registerCommand(new SendGroupChatMessage());
 		registerCommand(new CreateGroupChatMessage());
 		registerCommand(new SyncGroupChatMembers());

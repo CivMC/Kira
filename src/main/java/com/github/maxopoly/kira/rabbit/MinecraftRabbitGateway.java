@@ -42,6 +42,13 @@ public class MinecraftRabbitGateway {
 		rabbit.sendMessage(server, "sendmessage", json);
 	}
 
+    public void sendGuildTag(String server, UUID uuid, Boolean eligible) {
+        JSONObject json = new JSONObject();
+        json.put("uuid", uuid.toString());
+        json.put("eligible", eligible == null ? JSONObject.NULL : eligible);
+        rabbit.sendMessage(server, "guildtag", json);
+    }
+
     public void sendPatreon(String server, Map<UUID, String> tiers, Duration ttl) {
         JSONObject json = new JSONObject();
         for (Map.Entry<UUID, String> entry : tiers.entrySet()) {
